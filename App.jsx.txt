@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antonio Acosta - Contador Público</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navegación -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md shadow-sm py-4">
+        <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+            <span class="text-xl font-bold text-slate-800 flex items-center gap-2">
+                <i class="fas fa-chart-pie text-emerald-600"></i> A. ACOSTA
+            </span>
+            <div class="hidden md:flex gap-8 text-sm font-bold text-slate-600">
+                <a href="#inicio" class="hover:text-emerald-600">Inicio</a>
+                <a href="#servicios" class="hover:text-emerald-600">Servicios</a>
+                <a href="#recursos" class="hover:text-emerald-600">Recursos</a>
+                <a href="#contacto" class="hover:text-emerald-600">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="inicio" class="pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1 text-center md:text-left">
+                <div class="inline-block px-4 py-1.5 bg-emerald-50 text-emerald-700 rounded-full text-sm font-bold mb-4">
+                    Contador Público Independiente
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-slate-800 leading-tight mb-6">
+                    Gestión contable seria adaptada a la <span class="text-emerald-600">DNIT.</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                    Soy <strong>Antonio Acosta</strong>. Le ayudo a formalizar su negocio y gestionar sus impuestos con transparencia en Minga Guazú y todo Alto Paraná.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <a href="#contacto" class="bg-emerald-600 text-white px-8 py-3 rounded-lg font-bold hover:bg-emerald-700 shadow-lg transition-all">
+                        Solicitar Asesoría
+                    </a>
+                    <a href="tel:+595982663774" class="p-3 border border-slate-200 rounded-lg bg-white hover:text-emerald-600">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <img src="https://images.unsplash.com/photo-1554224155-1696413575b9?w=600&q=80" class="w-80 h-80 object-cover rounded-3xl shadow-2xl border-8 border-white" alt="Contabilidad">
+            </div>
+        </div>
+    </header>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-20 bg-white px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 flex items-center gap-3">
+                <span class="w-8 h-1 bg-emerald-600 rounded-full"></span> Servicios Especializados
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100">
+                    <i class="fas fa-file-invoice text-emerald-600 text-2xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Contabilidad General</h3>
+                    <p class="text-slate-600 text-sm">Gestión de balances y estados financieros mensuales bajo normas vigentes.</p>
+                </div>
+                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100">
+                    <i class="fas fa-shield-alt text-emerald-600 text-2xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Asesoría Fiscal (DNIT)</h3>
+                    <p class="text-slate-600 text-sm">Liquidación de IVA, IRP, IRE y cumplimiento de obligaciones en Marangatu.</p>
+                </div>
+                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100">
+                    <i class="fas fa-chart-line text-emerald-600 text-2xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Gestión Financiera</h3>
+                    <p class="text-slate-600 text-sm">Análisis de costos y flujos de caja para optimizar su rentabilidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recursos -->
+    <section id="recursos" class="py-20 bg-slate-50 px-6">
+        <div class="max-w-6xl mx-auto text-center mb-12">
+            <h2 class="text-3xl font-bold mb-4 italic text-emerald-600">Recursos Gratuitos</h2>
+            <p class="text-slate-600">Herramientas útiles para clientes y emprendedores.</p>
+        </div>
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
+            <!-- Tarjeta 1 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h4 class="font-bold text-slate-800">Calendario Tributario 2024</h4>
+                <p class="text-sm text-slate-500 my-4">Vencimientos de la DNIT según terminación de RUC.</p>
+                <a href="#" class="text-emerald-600 font-bold text-sm"><i class="fas fa-download"></i> Ver Ahora</a>
+            </div>
+            <!-- Tarjeta 2 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h4 class="font-bold text-slate-800">Plantilla Flujo de Caja</h4>
+                <p class="text-sm text-slate-500 my-4">Excel para control diario de ingresos y egresos.</p>
+                <a href="#" class="text-emerald-600 font-bold text-sm"><i class="fas fa-file-excel"></i> Descargar Gratis</a>
+            </div>
+            <!-- Tarjeta 3 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <h4 class="font-bold text-slate-800">Guía de Formalización</h4>
+                <p class="text-sm text-slate-500 my-4">Paso a paso para inscribirse en el RUC.</p>
+                <a href="#" class="text-emerald-600 font-bold text-sm"><i class="fas fa-book"></i> Leer PDF</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-20 px-6 bg-white">
+        <div class="max-w-4xl mx-auto bg-slate-900 rounded-[2.5rem] overflow-hidden flex flex-col md:flex-row text-white">
+            <div class="p-10 md:p-16 flex-1">
+                <h2 class="text-3xl font-bold mb-6">¿Hablamos?</h2>
+                <div class="space-y-6">
+                    <a href="mailto:acostantonio769@gmail.com" class="flex items-center gap-4 text-slate-300 hover:text-white">
+                        <i class="fas fa-envelope text-emerald-500"></i> acostantonio769@gmail.com
+                    </a>
+                    <a href="tel:+595982663774" class="flex items-center gap-4 text-slate-300 hover:text-white">
+                        <i class="fas fa-phone text-emerald-500"></i> +595 982 663774
+                    </a>
+                </div>
+            </div>
+            <div class="p-10 md:p-16 flex-1 bg-slate-800">
+                <!-- FORMULARIO REAL CON FORMSPREE -->
+                <form action="https://formspree.io/f/acostantonio769@gmail.com" method="POST" class="space-y-4">
+                    <input type="text" name="name" placeholder="Su Nombre" required class="w-full px-4 py-3 rounded-xl bg-slate-700 border-none text-white focus:ring-2 focus:ring-emerald-500 outline-none">
+                    <input type="email" name="email" placeholder="Su Email" required class="w-full px-4 py-3 rounded-xl bg-slate-700 border-none text-white focus:ring-2 focus:ring-emerald-500 outline-none">
+                    <textarea name="message" placeholder="Su Consulta" rows="3" required class="w-full px-4 py-3 rounded-xl bg-slate-700 border-none text-white focus:ring-2 focus:ring-emerald-500 outline-none"></textarea>
+                    <button type="submit" class="w-full py-3 bg-emerald-600 rounded-xl font-bold hover:bg-emerald-700 transition-all shadow-lg">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-400 text-sm">
+        <p>© 2024 Antonio Acosta - Alto Paraná, Paraguay</p>
+    </footer>
+
+</body>
+</html>
